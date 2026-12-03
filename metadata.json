@@ -1,0 +1,6 @@
+{
+  "name": "GamingDNA",
+  "description": "AI gaming assistant that analyzes player stats, interests, recommends PC and PlayStation games with direct store links, real-time sales price tracking, and predictive historical sale trend analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
